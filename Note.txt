@@ -1,0 +1,3 @@
+Links
+- DATASET PAGE: https://huggingface.co/datasets/mbien/recipe_nlg
+- DOWNLOAD DATASET: https://recipenlg.cs.put.poznan.pl/
