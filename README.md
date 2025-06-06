@@ -48,9 +48,6 @@ NLP-Project/
 │   ├── Demo_Generative.py
 │   └── Demo_RAG.py
 │
-├── diffusers/          # Diffusion models and related research
-│   └── ...
-│
 ├── notebooks/          # Main Jupyter notebooks for each topic
 │   ├── Audio_Processing.ipynb
 │   ├── Classification.ipynb
