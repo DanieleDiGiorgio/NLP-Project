@@ -100,7 +100,7 @@ The `demo/` folder contains Python scripts demonstrating generative and retrieva
 This project was developed by:
 - Marco Conti
 - Davide Corradina
-- Federico De Introna
+- Federico de Introna
 - Francesco Di Giore
 - Daniele Di Giorgio
 
