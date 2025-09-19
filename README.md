@@ -216,6 +216,15 @@ The notebook is [Sequence Labelling](notebooks/Sequence_labelling.ipynb).
       <img src="data/seq_1.png" alt="Screenshot 1" width="1000"/>
       <br/>
     </td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+
+<table>
+  <tr>
     <td valign="top" align="center">
         <h4>Standard NER</h4>
       <img src="data/seq_2.png" alt="Screenshot 2" width="400"/>
