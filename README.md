@@ -227,7 +227,7 @@ The notebook is [Sequence Labelling](notebooks/Sequence_labelling.ipynb).
   <tr>
     <td valign="top" align="center">
         <h4>Standard NER</h4>
-      <img src="data/seq_2.png" alt="Screenshot 2" width="400"/>
+      <img src="data/seq_2.png" alt="Screenshot 2" width="300"/>
       <br/>
     </td>
   </tr>
