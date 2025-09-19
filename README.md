@@ -3,6 +3,12 @@
 Welcome to the **NLP Project** repository!  
 This project was developed as part of the *Natural Language Processing* course at **Politecnico di Milano**.
 
+Subject: 088946 - Natural Language Processing
+
+Professor: Carman Mark James
+
+Academic Year: 2024/2025
+
 ## Overview
 
 This repository contains code, notebooks, demos, and resources related to various Natural Language Processing (NLP) tasks and techniques explored throughout the course. Key topics include:
@@ -95,6 +101,33 @@ The `demo/` folder contains Python scripts demonstrating generative and retrieva
 - **Demo Scripts**: Ready-to-run Python scripts for key models and pipelines.
 - **Exported HTML**: Notebooks are also available as HTML files for easy viewing.
 - **Videos**: Demo videos showcase the interface and results of the project.
+
+## Description of the Notebooks
+There are 8 notebooks, each of them highlighting a particular analysis on the dataset.
+
+### Preliminary Analysis
+It shows some preliminary analyses on the dataset RecipeNLG, to understand how it is structured, what are the tasks that can be performed and how can be performed.  
+The dataset contains a lot of recipes, with their features describing how a recipe is made up and how can be cooked. It is a very versatile dataset, we identified a lot of possible tasks it was designed for, such as classification, NER (Named Entity Recognition), Clustering, RAG, Generative chatbots, and so on.  
+The notebook is [Preliminary Analysis](notebooks/Preliminary_Analysis.ipynb).  
+
+<div align="center">
+
+<table>
+  <tr>
+    <td valign="top" align="center">
+        <h4></h4>
+      <img src="data/preliminary_1.png" alt="Screenshot 1" width="400"/>
+      <br/>
+    </td>
+    <td valign="top" align="center">
+        <h4></h4>
+      <img src="data/preliminary_2.png" alt="Screenshot 2" width="400"/>
+      <br/>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ## Authors
 This project was developed by:
