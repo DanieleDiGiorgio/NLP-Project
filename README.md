@@ -131,7 +131,7 @@ The notebook is [Preliminary Analysis](notebooks/Preliminary_Analysis.ipynb).
 
 ### Classification
 We perform a classification task on the dataset. In particular, the task is a binary classification because we classify each recipe according to the column "source", so to understand if the recipe was gathered from the web or taken from the Recipe1M dataset.  
-To do this taks, we use several Machine Learning methods for classification to highlight which method performs better and, in general, to show their performances, by showing the confusion matrix and using a train-validation-test pipeline.
+To do this taks, we use several Machine Learning methods for classification to highlight which method performs better and, in general, to show their performances, by showing the confusion matrix and using a train-validation-test pipeline.  
 The notebook is [Classification](notebooks/Classification.ipynb).
 
 <div align="center">
