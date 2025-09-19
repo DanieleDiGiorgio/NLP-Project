@@ -164,7 +164,7 @@ The notebook is [Text Search](notebooks/Text_Search.ipynb).
   <tr>
     <td valign="top" align="center">
         <h4>Comparison Text Search models</h4>
-      <img src="data/text_1.png" alt="Screenshot 1" width="400"/>
+      <img src="data/text_1.png" alt="Screenshot 1" width="800"/>
       <br/>
     </td>
   </tr>
@@ -203,7 +203,8 @@ We utilize SpaCy, a powerful NLP library, to perform a series of linguistic anal
 Additionally, in the final section, we implement a custom Named Entity Recognition (NER) model using SpaCy to learn to identify domain-specific entities in recipe data — such as ingredients.  
 Finally, we apply the textual features from recipe instructions to perform binary text classification tasks using deep learning models in TensorFlow/Keras. These tasks include:
 - Vegetarian vs. Non-Vegetarian classification, where we predict the dietary category based on recipe directions.
-- Gathered vs. Recipe1M source classification, where we predict whether a recipe was gathered via web scraping or came from the structured Recipe1M+ dataset.  
+- Gathered vs. Recipe1M source classification, where we predict whether a recipe was gathered via web scraping or came from the structured Recipe1M+ dataset.
+    
 The notebook is [Sequence Labelling](notebooks/Sequence_labelling.ipynb).
 
 <div align="center">
@@ -212,7 +213,7 @@ The notebook is [Sequence Labelling](notebooks/Sequence_labelling.ipynb).
   <tr>
     <td valign="top" align="center">
         <h4>Custom NER</h4>
-      <img src="data/seq_1.png" alt="Screenshot 1" width="400"/>
+      <img src="data/seq_1.png" alt="Screenshot 1" width="1000"/>
       <br/>
     </td>
     <td valign="top" align="center">
