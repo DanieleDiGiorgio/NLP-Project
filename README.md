@@ -154,7 +154,8 @@ The notebook is [Classification](notebooks/Classification.ipynb).
 </div>
 
 ### Text Search
-We perform Text Search, which means we create some indexes to perform some queries on the dataset by exploiting those indexes. The use of the indexes is useful because they speed up the process of searching the relevant documents inside the dataset for a given query.   In general, an index is composed of words and for each word, the documents where it appears are underlined, giving also, in some cases, the position of the word inside each document. So, the aim is to have an index of recipes and we can search for specific keywords, such as ingredients, in a fast way.  
+We perform Text Search, which means we create some indexes to perform some queries on the dataset by exploiting those indexes. The use of the indexes is useful because they speed up the process of searching the relevant documents inside the dataset for a given query.   
+In general, an index is composed of words and for each word, the documents where it appears are underlined, giving also, in some cases, the position of the word inside each document. So, the aim is to have an index of recipes and we can search for specific keywords, such as ingredients, in a fast way.  
 The notebook is [Text Search](notebooks/Text_Search.ipynb).  
 
 <div align="center">
